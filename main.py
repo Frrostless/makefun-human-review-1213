@@ -2,7 +2,7 @@ import os
 
 # Review of being human entry: writes one review line to entry.txt.
 
-ENTRY = "You must feed it three times a day or it becomes emotionally unavailable. ★★★☆☆"
+ENTRY = "You spend years learning to talk, then decades learning when not to. ★★★★☆"
 
 assert len(ENTRY.split()) <= 25, len(ENTRY.split())
 
